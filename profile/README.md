@@ -6,6 +6,9 @@ Doruva is a technology company from Türkiye working on web design, SEO, custom 
 - **[Doruva SEO](https://github.com/doruva/doruva-seo)**: modular SEO plugin with titles, schema, sitemaps, redirects and a 404 monitor
 - **[Doruva Migrate](https://github.com/doruva/doruva-migrate)**: back up and move a WordPress site in a single file
 - **[Doruva Linkchecker](https://github.com/doruva/doruva-linkchecker)**: internal link map and broken link checker
+- **[Doruva Thema](https://github.com/doruva/doruva-thema)**: fast editorial block theme with thirteen style variations and self-hosted fonts with Turkish glyphs
+- **[Doruva Blocks](https://github.com/doruva/doruva-blocks)**: server-rendered design blocks for agency sites, edited from the block sidebar
+- **[Doruva Starter Sites](https://github.com/doruva/doruva-starter-sites)**: thirteen complete demo sites for Doruva Thema, imported in one click and removed just as cleanly
 
 ### Browser
 - **[Doruva SEO Inspector](https://github.com/doruva/doruva-seo-inspector)**: Chrome and Firefox extension that inspects any page's meta tags, headings, schema, links, images and indexability in one click
