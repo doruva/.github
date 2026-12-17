@@ -2,6 +2,9 @@
 
 Doruva is a technology company from Türkiye working on web design, SEO, custom software and AI visibility. Alongside client work we turn the problems we keep solving into free, open-source tools for agencies and site owners.
 
+### Privacy
+- **[Doruva Consent](https://github.com/doruva/doruva-consent)**: free cookie consent for KVKK and GDPR with Google Consent Mode v2. One small script for any website, plus a WordPress plugin with automatic blocking, consent records and a cookie policy generator
+
 ### WordPress
 - **[Doruva SEO](https://github.com/doruva/doruva-seo)**: modular SEO plugin with titles, schema, sitemaps, redirects, a 404 monitor, llms.txt and AI crawler control. [On WordPress.org](https://wordpress.org/plugins/doruva-seo/)
 - **[Doruva Migrate](https://github.com/doruva/doruva-migrate)**: back up and move a WordPress site in a single file
